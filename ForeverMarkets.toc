@@ -1,4 +1,4 @@
-## Interface: 120105, 16001
+## Interface: 120105, 120107, 16001
 ## Title: ForeverMarkets
 ## Notes: Records your gold, stock, auction house searches and trades for the Forever Markets website, carries out the plan it sends, and finds vendor flips.
 ## Author: Peavers
